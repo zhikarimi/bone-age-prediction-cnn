@@ -1,0 +1,30 @@
+# Dataset files and images
+bone_age/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Model checkpoints, logs, and generated outputs
+*.h5
+*.hdf5
+logs/
+outputs/
+model_summary.txt
+trained_image.png
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
